@@ -1,54 +1,45 @@
-# retro-technologies
-RETRO Technologies
+# RETRO Technologies
 
-Technology Without Boundaries.
+**Technology Without Boundaries.**
 
-RETRO Technologies is an umbrella technology ecosystem bringing together independent digital products across AI, automation, engineering, gaming, entertainment, and developer tools.
+RETRO Technologies is the umbrella ecosystem for independent digital products across AI engineering, automation, developer tools, creator workflows, design, Android, healthcare, gaming, and entertainment.
 
-Ecosystem
+## Portfolio principles
 
-Product| Division| Description
-NEXUS-AI| AI & Automation| AI platform and agent orchestration
-RepoPilot AI| AI & Automation| Repository intelligence and developer assistance
-Pulse| Entertainment| Music discovery and streaming experience
-Arcane Protocol| Gaming| Sci-fi FPS game project
-AI Engineering OS| Engineering| AI-assisted engineering workspace
-Gemini GitHub Bridge| Integrations| AI and GitHub workflow integration
+- Independent product identities and clear repository ownership
+- Shared governance without silently coupling unrelated products
+- Transparent project and milestone status
+- Evidence-based feature, security, and release claims
+- Privacy-conscious engineering and explicit human approval for consequential actions
+- Free-first development and no unapproved paid infrastructure
 
-Website
+## Project groups
 
-The RETRO Technologies website will serve as the central discovery platform for these independent products.
+The portfolio is organized into these broad groups:
 
-Design direction
+| Group | Example repositories / projects |
+|---|---|
+| AEGIS / Android | Aegis OS, OpenDroid, OpenRing, Sonara, Filee, Wallpapers |
+| AI Engineering & Agents | RETRO AI Engineering, SAM, Project.codex, NEXUS AI, RepoPilot AI, AI Engineering OS, Gemini–GitHub Bridge, Retro Code Engine |
+| Creator / Social | Social AI Studio, CREATOR OS, Vindex |
+| Design / IndieForge | IndieForge Studio, DITHER Design System, RETRO Technologies website |
+| Healthcare | PharmaFlow and PharmaFlow Android |
+| Media / Entertainment | Crimson Eclipse, The City That Forgot the Moon, Arcane Protocol, Ashen Spiral, flash-card app |
 
-- Deep Obsidian: "#0B0F12"
-- Neon Emerald: "#00FF87"
+This is a grouping guide, not a statement that every listed repository is implemented, independently active, or release-ready. Historical repositories and companion components should remain grouped with their current project identity rather than counted as separate products.
+
+## Ecosystem website
+
+The RETRO Technologies website is a separate umbrella discovery/catalogue project. It should describe each product using its own verified README, milestone records, and release evidence. It must not imply that a planned product or deployment is already live.
+
+## Design direction
+
+- Deep Obsidian: `#0B0F12`
+- Neon Emerald: `#00FF87`
 - White typography
 - Responsive layouts
 - Glassmorphism and subtle grid effects
 
-Principles
+## Governance
 
-- Independent product identities
-- Transparent development statuses
-- Evidence-based feature descriptions
-- Security-conscious engineering
-- Accessible and user-focused design
-
-Development
-
-The umbrella website is maintained separately from the individual product repositories.
-
-Default branch: "main"
-
-Website development branch: "feat/retro-website-v1"
-
-No product repository is modified by this website project.
-
-Status
-
-Website: Planned
-
-Ecosystem catalogue: Planned
-
-Deployment: Not yet configured
+The umbrella website and portfolio catalogue do not automatically modify or control individual product repositories. Each project retains its own branch, review, security, and release boundaries. No product deployment, billing, or infrastructure provisioning is authorized by this README.
